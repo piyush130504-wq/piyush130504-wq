@@ -12,7 +12,7 @@ B.Tech Computer Science and Engineering student at **Birla Institute of Technolo
 
 | Project | Description |
 |---|---|
-| [REEP](https://github.com/piyush130504-wq/REEP) | Full-stack platform for Rodic's Engineering Excellence Program — React, FastAPI, MongoDB |
+| [Rodic Engineering Excellence Program](https://github.com/piyush130504-wq/Rodic-Engineering-Excellence-Program) | Full-stack platform for Rodic's Engineering Excellence Program — React, FastAPI, MongoDB |
 | [Rodic Innovations AI Checker](https://github.com/piyush130504-wq/rodic-ai-checker) | AI-powered startup idea evaluation platform using the OpenAI API |
 | [Cropred](https://github.com/piyush130504-wq/Cropred) | AI/ML crop yield prediction and optimization using XGBoost, LSTM, and Explainable AI |
 | [digit-prediction](https://github.com/piyush130504-wq/digit-prediction) | Multiclass image classification using transfer learning |
