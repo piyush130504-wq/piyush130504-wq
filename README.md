@@ -26,6 +26,3 @@ B.Tech Computer Science and Engineering student at **Birla Institute of Technolo
 **Data & Infra:** MongoDB, PostgreSQL, Redis, Docker, AWS, Git/GitHub, CI/CD, Vercel
 **AI/ML:** Generative AI, OpenAI API, XGBoost, LSTM, Explainable AI (XAI)
 
-## GitHub Stats
-
-![Piyush's GitHub stats](https://github-readme-stats.vercel.app/api?username=piyush130504-wq&show_icons=true&theme=default)
