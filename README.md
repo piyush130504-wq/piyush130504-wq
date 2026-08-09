@@ -1,11 +1,13 @@
 # Hi, I'm Piyush Priyadarshi 👋
 
-B.Tech Computer Science and Engineering student at **Birla Institute of Technology, Mesra**, building AI-powered full-stack applications and exploring machine learning.
+**Software & AI Engineer | Full-Stack Developer | AI-Native Builder**
 
-- 💼 Software & AI Engineer Intern at **Rodic Consultants** — building React/FastAPI platforms and AI-driven evaluation tools
-- 🔌 Data Centre Engineer Intern at **Beltron** — VM provisioning, backup systems, and enterprise IT infrastructure
-- 🧑‍🤝‍🧑 General Secretary, IEEE Student Branch, BIT Mesra
-- 🌱 Currently sharpening my skills in system design, DevOps, and applied ML
+B.Tech Computer Science and Engineering student at **Birla Institute of Technology, Mesra**, building production-oriented full-stack applications and AI-powered products.
+
+- 💼 **Software & AI Engineer Intern @ Rodic Consultants** — built and deployed React/FastAPI platforms and AI-powered evaluation tools
+- 🔌 **Data Centre Engineer Intern @ BELTRON** — worked on VM provisioning, backup systems, and enterprise IT infrastructure
+- 🧑‍🤝‍🧑 **General Secretary, IEEE Student Branch, BIT Mesra**
+- 🌱 Currently exploring **AI-native development, system design, backend engineering, and applied ML**
 - 📫 Reach me at **piyush130504@gmail.com** or [LinkedIn](https://linkedin.com/in/piyush-priyadarshi-449251328)
 
 ## Featured Projects
